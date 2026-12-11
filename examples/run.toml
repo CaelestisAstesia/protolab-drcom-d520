@@ -1,0 +1,10 @@
+[run]
+protocol = "drcom-d520"
+host = "127.0.0.1"
+port = 0
+ready = "instance.json"
+trace = "d520.pcapng"
+
+[plugin]
+accounts = "accounts.json"
+scenario = "normal"

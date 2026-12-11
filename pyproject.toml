@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protolab-drcom-d520"
+version = "0.1.0"
+description = "Dr.COM D520 loopback mock plugin for ProtoLab"
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["protolab==0.2.0"]
+
+[project.entry-points."protolab.protocols.v1"]
+drcom-d520 = "protolab_drcom_d520.plugin:create"
+
+[tool.setuptools.packages.find]
+where = ["src"]
